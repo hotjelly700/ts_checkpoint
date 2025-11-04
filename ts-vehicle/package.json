@@ -1,0 +1,18 @@
+{
+  "name": "ts-vehicle",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/vehicle.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/vehicle.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^20.5.0"
+  }
+}
